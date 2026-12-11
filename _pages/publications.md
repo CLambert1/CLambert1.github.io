@@ -69,6 +69,8 @@ Peer-reviewed journals
 
 Technical reports
 -----
+6 - Rodríguez-Juncá A., **Lambert C.**, Chero G., Authier M., Saavedra C., Vázquez, J.A., Miranda D., Fais A., Pérez-Gil M., Aguilar de Soto N. (2026). Collision risk assessment for sperm whales (\textit{Physeter macrocephalus}) in the Canary Islands. Proyecto LIFE INTEMARES. Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO), Fundación Biodiversidad
+
 5 - **Lambert C.**, Ridoux V., Dorémus G. (2021) Monitoring cetacean populations using multi-disciplinary scientific surveys. Report for the ACCOBAMS Scientific Committee. 
 
 4 - ACCOBAMS (2021). Estimates of abundance and distribution of cetaceans, marine mega-fauna and marine litter in the Mediterranean Sea from 2018-2019 surveys. By Panigada S., Boisseau O., Canadas A., **Lambert C.**, Laran S., McLanaghan R., Moscrop A. Ed. ACCOBAMS - ACCOBAMS Survey Initiative Project, Monaco, 177 pp. [link](https://accobams.org/fr/asi-results-for-the-mediterranean-and-black-sea-are-out/)
